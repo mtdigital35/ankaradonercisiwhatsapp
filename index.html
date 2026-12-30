@@ -72,20 +72,14 @@
       opacity: .9;
     }
 
-    .brand-mark {
-      width: 80px;
-      height: 80px;
-      display: grid;
-      place-items: center;
-      margin: 0 auto 24px;
-      border: 1px solid rgba(245, 201, 120, .4);
-      border-radius: 25px;
-      color: #f5d18c;
-      background: linear-gradient(145deg, rgba(145, 47, 34, .82), rgba(94, 27, 23, .82));
-      box-shadow: 0 12px 32px rgba(0, 0, 0, .24), inset 0 1px rgba(255, 255, 255, .12);
+    .brand-logo {
+      display: block;
+      width: min(100%, 270px);
+      height: auto;
+      margin: 0 auto 20px;
+      border-radius: 16px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, .24);
     }
-
-    .brand-mark svg { width: 44px; height: 44px; }
 
     .eyebrow {
       margin: 0 0 10px;
@@ -187,12 +181,7 @@
 </head>
 <body>
   <main class="card" aria-labelledby="page-title">
-    <div class="brand-mark" aria-hidden="true">
-      <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M12 37.5 14.2 30A16 16 0 1 1 20 35.5L12 37.5Z" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"/>
-        <path d="M19 17.3c.4-.9 1-1 1.6-1 .4 0 .8 0 1.1.8l1.4 3.2c.2.5.2.9-.1 1.3l-1 1.3c-.3.4-.4.8-.1 1.2 1.2 2 2.8 3.5 4.9 4.6.4.2.8.2 1.1-.2l1.6-1.9c.3-.4.8-.5 1.2-.3l3.1 1.5c.6.3.8.6.8 1 0 .9-.5 2.5-1.6 3.4-1 .9-2.5 1.4-4 1.1-1.4-.3-3.1-.8-5.5-2.3-3.2-1.9-5.5-4.8-6.3-6-1.2-1.7-2.4-4.5-2.3-6.5.1-2 1.1-3.4 2.1-4.2Z" fill="currentColor"/>
-      </svg>
-    </div>
+    <img class="brand-logo" src="assets/donerci-logo.jpg" alt="Ankara Dönercisi — Meşhur Ramazan Usta" width="1570" height="1050">
 
     <p class="eyebrow">Meşhur Ramazan Usta</p>
     <h1 id="page-title">Ankara Dönercisi</h1>
